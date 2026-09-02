@@ -1,4 +1,4 @@
-# Panthers Marketplace 🐆💲
+# Panthers Marketplace 🐆💲🎓
 
 Panthers Marketplace is an iOS marketplace built exclusively for Florida International University (FIU) students.
 
