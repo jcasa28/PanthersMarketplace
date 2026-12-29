@@ -6,17 +6,6 @@ The platform allows students to buy and sell used items within the FIU community
 
 Unlike general-purpose marketplaces, Panthers Marketplace is designed around a university-verified community. User registration is restricted to valid FIU email addresses, helping keep the marketplace limited to FIU students.
 
-### Purpose
-
-College students frequently need textbooks, electronics, furniture, clothing, school supplies, and other items while trying to keep expenses low. At the same time, students often own items they no longer use that could be useful to someone else on campus.
-
-Panthers Marketplace connects these two groups:
-
-* Buyers can find affordable second-hand products from other FIU students.
-* Sellers can earn money by listing items they no longer need.
-* Students interact within a marketplace designed specifically for their university community.
-
-The goal is to create a more affordable and convenient way for students to exchange goods while promoting reuse within the FIU community.
 
 ### Student Marketplace
 
@@ -29,6 +18,20 @@ Students can use the platform to buy and sell second-hand goods within their uni
 * School supplies
 * Dorm and apartment items
 * Other student essentials
+
+
+### Purpose
+
+College students frequently need textbooks, electronics, furniture, clothing, school supplies, and other items while trying to keep expenses low. At the same time, students often own items they no longer use that could be useful to someone else on campus.
+
+Panthers Marketplace connects these two groups:
+
+* Buyers can find affordable second-hand products from other FIU students.
+* Sellers can earn money by listing items they no longer need.
+* Students interact within a marketplace designed specifically for their university community.
+
+The goal is to create a more affordable and convenient way for students to exchange goods while promoting reuse within the FIU community.
+
 
 ### Project Documentation
 
