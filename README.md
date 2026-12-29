@@ -20,6 +20,11 @@ Students can use the platform to buy and sell second-hand goods within their uni
 * Other student essentials
 
 
+<p align="center">
+  <img src="./panthers.gif" width="280" alt="Panthers Marketplace Demo" />
+</p>
+
+
 ### Purpose
 
 College students frequently need textbooks, electronics, furniture, clothing, school supplies, and other items while trying to keep expenses low. At the same time, students often own items they no longer use that could be useful to someone else on campus.
